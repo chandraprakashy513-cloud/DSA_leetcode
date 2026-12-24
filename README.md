@@ -14,6 +14,7 @@
 | [0125-valid-palindrome](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0290-word-pattern) |
 | [0345-reverse-vowels-of-a-string](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0383-ransom-note) |
@@ -356,6 +357,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -373,6 +375,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -387,6 +390,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
@@ -440,4 +444,8 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
