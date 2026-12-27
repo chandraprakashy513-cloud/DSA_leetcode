@@ -358,6 +358,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -376,6 +377,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -392,6 +394,7 @@
 | [0226-invert-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0543-diameter-of-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -448,4 +451,8 @@
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0257-binary-tree-paths) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
