@@ -25,6 +25,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3894-traffic-signal-color](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -197,6 +198,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -287,6 +289,7 @@
 | [0844-backspace-string-compare](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2390-removing-stars-from-a-string](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
