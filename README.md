@@ -63,6 +63,7 @@
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3903-smallest-stable-index-i](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -259,6 +260,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [3903-smallest-stable-index-i](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
