@@ -189,6 +189,7 @@
 | [0013-roman-to-integer](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0231-power-of-two) |
@@ -445,6 +446,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Monotonic Queue
 |  |
@@ -475,4 +477,8 @@
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
