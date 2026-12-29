@@ -61,6 +61,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3903-smallest-stable-index-i](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -213,6 +214,7 @@
 | [0287-find-the-duplicate-number](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0645-set-mismatch](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0645-set-mismatch) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Pigeonhole Principle
 |  |
@@ -443,11 +445,13 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/1791-find-center-of-star-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -481,4 +485,12 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/0070-climbing-stairs) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chandraprakashy513-cloud/DSA_leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
